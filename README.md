@@ -16,11 +16,11 @@ This project is built to add, view, update, and delete employee records along wi
  Tech Stack
 Frontend:
 
-HTML, CSS, JavaScript (or React if you used React)
+HTML, CSS, JavaScript ,React.js
 
 Backend:
 
-Node.js & Express (or Django if you used Python backend)
+Node.js & Express 
 
 Database:
 
